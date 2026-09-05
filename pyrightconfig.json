@@ -1,0 +1,9 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.14",
+  "extraPaths": [
+    ".venv/Lib/site-packages"
+  ],
+  "reportUnusedFunction": "none"
+}
